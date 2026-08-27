@@ -31,6 +31,16 @@
 | 🔴 红色记忆线 | 一大会址 · 二大会址 · 团中央旧址 · 孙中山故居 · 周公馆 | 约 35 分钟 |
 | 👨‍👩‍👧 亲子时光线 | 中山公园 · 长风公园 · 静安雕塑公园 · 大宁灵石公园 | 约 70 分钟 |
 
+## 📸 界面预览
+
+<div align="center">
+  <img src="sources/58b3fb027cbd37bf5eed7b4e49c9ab01.png" width="48%" alt="界面预览 1" />
+  <img src="sources/ada017cdeba58e17db7e2bfc3fbd607b.png" width="48%" alt="界面预览 2" />
+  <img src="sources/af37d6502ae4c16e06a04f063590b13a.png" width="48%" alt="界面预览 3" />
+  <img src="sources/c463f4d726f1e7be029638be6570bf21.png" width="48%" alt="界面预览 4" />
+  <img src="sources/f671a63a0cac985f3287c2dce99e9114.png" width="48%" alt="界面预览 5" />
+</div>
+
 ## 🛠️ 技术栈
 
 - **前端**：Vue 3 + Vite + Vue Router
